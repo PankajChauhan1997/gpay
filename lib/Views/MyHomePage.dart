@@ -29,10 +29,10 @@ class MyHomePage extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceAround,
 
             children: [
-              moneyWidget('images/gPay/gp_upi_id.png', "Scan any\nQR code"),
-              moneyWidget('images/gPay/gp_phone_number.png', "Pay\nanyone"),
-              moneyWidget('images/gPay/gp_benk_transfer.png', "Bank\ntransfer"),
-              moneyWidget(
+              MoneyWidget('images/gPay/gp_upi_id.png', "Scan any\nQR code"),
+              MoneyWidget('images/gPay/gp_phone_number.png', "Pay\nanyone"),
+              MoneyWidget('images/gPay/gp_benk_transfer.png', "Bank\ntransfer"),
+              MoneyWidget(
                 'images/gPay/gp_self_transfer.png',
                 "Mobile\nrecharge",
               ),
@@ -46,6 +46,8 @@ class MyHomePage extends StatelessWidget {
               textAlign: TextAlign.start,
             ),
           ),
+
+          MoneyWidget("images/gPay/gp_upi_id.png", "Pankaj", isCircle: true),
         ],
       ),
     );

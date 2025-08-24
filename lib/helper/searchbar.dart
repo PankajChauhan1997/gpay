@@ -29,7 +29,7 @@ Widget Searchbar() {
   );
 }
 
-Widget moneyWidget(String image, String title) {
+Widget MoneyWidget(String image, String title, {bool isCircle = false}) {
   return Column(
     mainAxisAlignment: MainAxisAlignment.spaceBetween,
     children: [
@@ -37,7 +37,9 @@ Widget moneyWidget(String image, String title) {
         height: 50,
         width: 50,
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(8),
+          borderRadius: isCircle
+              ? BorderRadius.circular(30)
+              : BorderRadius.circular(8),
           color: Color.fromARGB(255, 166, 184, 235),
         ),
         child: Padding(
